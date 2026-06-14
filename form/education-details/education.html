@@ -1,0 +1,92 @@
+<fieldset>
+    <legend>education Information</legend>
+    <title>education information</title>
+<label for="ningth roll no">Ninth Roll No:</label>
+<input type="text" id="ninth roll no" required name="ninth roll no" minlength="3" placeholder="type your ninth roll no"><br><br>
+<br>
+<label for="matric roll no">Matric Roll No:</label>
+<input type="text" id="matric roll no" required name="matric roll no" minlength="3" placeholder="type your matric roll no"><br><br>
+<br>
+<label for="school name">school name:</label>
+<input type="text" id="school name" required name="school name" minlength="3" placeholder="type your school name"><br><br>
+<br>
+<label for="ninth passing year">Ninth Passing Year:</label>
+<input type="text" id="ninth passing year" required name="ninth passing year" minlength="4" maxlength="4" placeholder="type your ninth passing year"><br><br>
+<br>
+<label for="matric passing year">Matric Passing Year:</label>
+<input type="text" id="matric passing year" required name="matric passing year" minlength="4" maxlength="4" placeholder="type your matric passing year"><br><br>
+<br>
+<label for="total marks">Total Marks:</label>
+<input type="text" id="total marks" required name="total marks" minlength="1" maxlength="3" placeholder="type your total marks"><br><br>
+<br>
+<label for="obtained marks">Obtained Marks:</label>
+<input type="text" id="obtained marks" required name="obtained marks" minlength="1" maxlength="3" placeholder="type your obtained marks"><br><br>
+<br>
+<label for="scaled marks">Scaled Marks:</label>
+<input type="text" id="scaled marks" required name="scaled marks" minlength="1" maxlength="3" placeholder="type your scaled marks"><br><br>
+<br>
+<label for="scaled obtained marks">Scaled Obtained Marks:</label>
+<input type="text" id="scaled obtained marks" required name="scaled obtained marks" minlength="1" maxlength="3" placeholder="type your scaled obtained marks"><br><br>
+<br>
+<h3>select province</h3>
+<select name="province">
+    <option value="punjab">Punjab</option>
+    <option value="sindh">Sindh</option>
+    <option value="khyber pakhtunkhwa">Khyber Pakhtunkhwa</option>
+    <option value="balochistan">Balochistan</option>
+    <option value="islamabad capital territory">Islamabad Capital Territory</option>
+    <option value="azad kashmir">Azad Kashmir</option>
+    <option value="gilgit baltistan">Gilgit Baltistan</option>
+    <option value="other">Other</option>
+</select>
+<br>
+<h3>select subject/</h3>
+<select name="subject">
+    <option value="pre medical">Pre Medical</option>
+    <option value="pre engineering">Pre Engineering</option>
+    <option value="computer science">Computer Science</option>
+    <option value="general science">General Science</option>
+    <option value="arts">Arts</option>
+    <option value="other">Other</option>
+</select>
+<br>
+<form>
+  <!-- tere input yahan -->
+  
+  <button type="submit" style="border:none; background:none;">
+    <img src="submit.png" width="150">
+  </button>
+</form>
+
+<p id="msg" style="display:none; color:green;">Your form is submitted successfully</p>
+
+<script>
+document.querySelector('form').onsubmit = function(e){
+  e.preventDefault();
+  document.getElementById('msg').style.display = 'block';
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
